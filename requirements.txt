@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scipy
+networkx
+matplotlib
+seaborn
+openpyxl
+xlsxwriter
+python-louvain
+pyvis
+statsmodels
+scikit-learn
